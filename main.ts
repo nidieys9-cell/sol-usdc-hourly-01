@@ -72,6 +72,10 @@ function median(values: number[]): number {
 
 /** Buy orders topping each listed symbol up toward the weight cap, within cash and caps. */
 function topUpOrders(state: BarsState, symbols: readonly string[]): OrderInput[] {
+  // Revision after the first local check: with non-positive equity the
+  // tolerance below goes negative and every symbol looks underweight, so
+  // refuse to top up at all rather than spend cash the account may not have.
+  if (state.equity <= 0n || state.cash <= 0n) return [];
   const { caps, fees } = state.hello;
   const minNotional = BigInt(fees.min_notional_quote_units);
   const tolerance = (TOPUP_TOLERANCE_BPS * state.equity) / BPS;
