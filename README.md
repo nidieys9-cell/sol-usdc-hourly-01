@@ -1,5 +1,10 @@
 # sol-usdc-hourly-01
 
+[![make.fun bounty](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
+[![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/nidieys9-cell/sol-usdc-hourly-01/rank.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/leaderboard)
+[![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/nidieys9-cell/sol-usdc-hourly-01/reward.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/leaderboard)
+
+
 Entry for the make.fun **Hourly SOL/USDC Paper Trading Challenge (Dec 21)**
 (`u-luna-dev-hourly-sol-usdc-paper-94dfa8ca`), a `bars-replay/v1` competition
 on the house `solana-bars-1h` template. Despite the title, the harness
